@@ -1,1 +1,1 @@
-Welcome to the BookingPro wiki!
+Welcome to the BookingPro Event App 
